@@ -1,4 +1,4 @@
-Welcome to the Connected wiki!
+Welcome to the Flamingo wiki!
 
 [MVP](https://github.com/willorwgl/Connected/wiki/MVP)
 
