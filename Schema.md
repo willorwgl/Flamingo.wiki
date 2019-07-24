@@ -56,3 +56,36 @@
 | friend_id   | integer   | not null, indexed, foreign key |
 | id          | integer   | not null, primary key          |
 
+# Post
+
+| column_name | data_type | details/validations            |
+|-------------|-----------|--------------------------------|
+| id          | integer   | not null, primary key          |
+| body        | text      |                                |
+| body_image  | binary    |                                |
+| user_id     | integer   | not null, indexed, foreign key |
+| created_at  | datetime  | not null                       |
+| updated_at  | datetime  | not null                       |
+
+# Comment 
+
+| column_name       | data_type | details/validations            |
+|-------------------|-----------|--------------------------------|
+| id                | integer   | not null, primary key          |
+| body              | string    | not null                       |
+| post_id           | integer   | not null, indexed, foreign key |
+| user_id           | integer   | not null, indexed, foreign key |
+| parent_comment_id | integer   |                                |
+| created_at        | datetime  | not null                       |
+| updated_at        | datetime  | not null                       |
+
+# like
+
+| column_name | data_type | details/validations            |
+|-------------|-----------|--------------------------------|
+| id          | integer   | not null, primary key          |
+| user_id     | integer   | not null, indexed, foreign key |
+| post_id     | integer   | not null, indexed, foreign key |
+| type        | string    | not null                       |
+| created_at  | datetime  | not null                       |
+| updated_at  | datetime  | not null                       |
