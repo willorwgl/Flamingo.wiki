@@ -31,7 +31,6 @@
 | current     | boolean   | not null                       |
 | from_date   | date      |                                |
 | to_date     | date      |                                |
-| user_id     | integer   | not null, indexed, foreign key |
 
 # College
 
@@ -46,7 +45,7 @@
 | concentration2 | string    |                                |
 | concentration3 | string    |                                |
 | attended_for   | boolean   | not null                       | (college default / graduate school) 
-| user_id        | integer   | not null, indexed, foreign key |
+
 
 # Friends Join Table
 
