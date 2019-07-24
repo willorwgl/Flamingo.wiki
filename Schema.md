@@ -48,3 +48,11 @@
 | attended_for   | boolean   | not null                       | (college default / graduate school) 
 | user_id        | integer   | not null, indexed, foreign key |
 
+# Friends Join Table
+
+| column_name | data_type | details/validations            |
+|-------------|-----------|--------------------------------|
+| user_id     | integer   | not null, indexed, foreign key |
+| friend_id   | integer   | not null, indexed, foreign key |
+| id          | integer   | not null, primary key          |
+
