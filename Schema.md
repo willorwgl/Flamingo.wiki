@@ -80,13 +80,23 @@
 | created_at        | datetime  | not null                       |
 | updated_at        | datetime  | not null                       |
 
-# like
+# post_like
 
 | column_name | data_type | details/validations            |
 |-------------|-----------|--------------------------------|
 | id          | integer   | not null, primary key          |
 | user_id     | integer   | not null, indexed, foreign key |
 | post_id     | integer   | not null, indexed, foreign key |
+| type        | string    | not null                       |
+| created_at  | datetime  | not null                       |
+| updated_at  | datetime  | not null                       |
+
+# comment like
+| column_name | data_type | details/validations            |
+|-------------|-----------|--------------------------------|
+| id          | integer   | not null, primary key          |
+| user_id     | integer   | not null, indexed, foreign key |
+| comment_id  | integer   | not null, indexed, foreign key |
 | type        | string    | not null                       |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
