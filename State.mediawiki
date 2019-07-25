@@ -3,16 +3,24 @@
   user: {
      first name, last name, email, phone,
      profile: {
-        profile-image, cover-image
+        profile-image,
+        cover-image
      },
-     workplaces: {
-        .....
+     workplace: {
+        description, company, location, position
      },
      education: {
-        .....
+        school, description
      },
      friends: {
-        .....
+        101: {
+            first name,  
+            last name,
+            profile: {
+                 profile-image
+            }
+        },
+        ....
      }
   }
   }
