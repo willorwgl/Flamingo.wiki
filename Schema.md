@@ -28,9 +28,6 @@
 | position    | string    |                                |
 | city_town   | string    |                                |
 | description | text      |                                |
-| current     | boolean   | not null                       |
-| from_date   | date      |                                |
-| to_date     | date      |                                |
 | user_id     | integer   | not null, indexed, foreign key |
 
 # College
@@ -38,14 +35,7 @@
 | column_name    | data_type | details/validations            |
 |----------------|-----------|--------------------------------|
 | school         | string    | not null                       |
-| from_date      | date      |                                |
-| to_date        | date      |                                |
-| graduated      | boolean   | not null                       | (graduated default)
 | description    | text      |                                |
-| concentration1 | string    |                                |
-| concentration2 | string    |                                |
-| concentration3 | string    |                                |
-| attended_for   | boolean   | not null                       | (college default / graduate school) 
 | user_id        | integer   | not null, indexed, foreign key |
 
 
