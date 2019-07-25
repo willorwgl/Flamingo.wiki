@@ -64,7 +64,8 @@
 | id          | integer   | not null, primary key          |
 | body        | text      |                                |
 | body_image  | binary    |                                |
-| user_id     | integer   | not null, indexed, foreign key |
+| author_id   | integer   | not null, indexed, foreign key |
+| user_id     | integer   | not null, indexed, foreign key | ( the user that the wall belongs to)
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 
