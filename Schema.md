@@ -30,7 +30,7 @@
 | description | text      |                                |
 | user_id     | integer   | not null, indexed, foreign key |
 
-# College
+# Education
 
 | column_name    | data_type | details/validations            |
 |----------------|-----------|--------------------------------|
