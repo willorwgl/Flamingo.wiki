@@ -18,7 +18,7 @@
 * Users can like and unlike comments and posts
 ### 8. README.md
 Bonus: 
-### News Feed
+### News Feed ( 1 - 2 days ) 
 ### Searching ( 1 day )
 ### Messaging ( 3 days )
 ### Notification ( 2 days )
