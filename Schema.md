@@ -14,8 +14,8 @@
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
 
-index on email, unique: true
-index on session_token, unique: true
+* index on email, unique: true
+* index on session_token, unique: true
 
 
 # Friends Join Table
@@ -27,10 +27,10 @@ index on session_token, unique: true
 | friend_id   | integer   | not null, indexed, foreign key |
 | id          | integer   | not null, primary key          |
 
-index on user_id
-index on friend_id
-user_id references users
-friend_id references users
+* index on user_id
+* index on friend_id
+* user_id references users
+* friend_id references users
 
 # Posts
 
@@ -42,8 +42,8 @@ friend_id references users
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 
-index on author_id
-author_id references users
+* index on author_id
+* author_id references users
 
 # Posts and Walls Join Table
 
@@ -55,10 +55,10 @@ author_id references users
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 
-index on author_id
-index on wall_id
-author_id references users
-wall_id references users
+* index on author_id
+* index on wall_id
+* author_id references users
+* wall_id references users
 
 
 # Comments 
@@ -73,12 +73,12 @@ wall_id references users
 | created_at        | datetime  | not null                       |
 | updated_at        | datetime  | not null                       |
 
-index on post_id
-index on user_id
-index on parent_comment_id
-post_id references posts
-user_id references users
-parent_comment_id references comments
+* index on post_id
+* index on user_id
+* index on parent_comment_id
+* post_id references posts
+* user_id references users
+* parent_comment_id references comments
 
 
 # Likes
@@ -92,10 +92,10 @@ parent_comment_id references comments
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 
-index on post_id
-index on user_id
-post_id references posts
-user_id references users
+* index on post_id
+* index on user_id
+* post_id references posts
+* user_id references users
 
 # Bonus
 
@@ -109,8 +109,8 @@ user_id references users
 | description | text      |                                |
 | user_id     | integer   | not null, indexed, foreign key |
 
-index on user_id
-user_id references users
+* index on user_id
+* user_id references users
 
 # Education
 
@@ -120,8 +120,8 @@ user_id references users
 | description    | text      |                                |
 | user_id        | integer   | not null, indexed, foreign key |
 
-index on user_id
-user_id references users
+* index on user_id
+* user_id references users
 
 ---------------------- please ignore ---------------------------
 # Profile: 
