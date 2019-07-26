@@ -1,28 +1,60 @@
 {
-  entities {
-  user: {
-     first name, last name, email, phone,
-     profile: {
-        profile-image,
-        cover-image
-     },
-     workplace: {
-        description, company, location, position
-     },
-     education: {
-        school, description
-     },
-     friends: {
-        101: {
-            first name,  
-            last name,
-            profile: {
-                 profile-image
-            }
-        },
-        ....
-     }
+  entities: {
+    current_user: {
+      firstName: "william",
+      lastName: "lu",
+      email: "willorwgl@gmail.com",
+      phone: 9176409186,
+      gender: "male",
+      workplace: {
+        ...
+      },
+      education: {
+        ...
+      },
+      friends: {
+        ...
+      },
+      newsFeed: {
+        posts: {
+           1: {
+             body: "yay first post",
+             comments: {
+               1: {
+                 body: "first comment as well",
+                 childComments: {
+                   387: {
+                     body: "congrats",
+                      commenter: {
+                        ...
+                      }   
+                   }
+                 },
+                likes: {
+                  832: {
+                    type: "haha",
+                    liker: {
+                      ...
+                    }
+                  }
+                }
+               }
+             }
+           } 
+        }
+      }
+
+    },
+    last_visited_profile: {
+      should be the same as user
+    }
   }
+  errors: {
+    signup: "",
+    login: "",
+  },
+  session: {
+    current_user
   }
 
 }
