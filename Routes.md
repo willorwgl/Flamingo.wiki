@@ -39,11 +39,11 @@
     * About
         * Overview
         * Workplace
-            * Workplace form 
+            * WorkplaceForm 
         * Education
-            * Education form
+            * EducationForm
         * Information
-            * Information form
+            * InformationForm
     * MainFriends
     * Photos
 
