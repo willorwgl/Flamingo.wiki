@@ -4,12 +4,11 @@ Get / StaticPagesController#root
 
 # Users 
 
-* `Get /api/users/:id`    show all users
-* `Get /api/users`        show user info
+* `Get /api/users/:id`    fetch a particular user
+* `Get /api/users`        fetch all users
 * `Post /api/users`       sign up
 * `Patch /api/users/:id`  edit user
 * `Delete /api/users/:id` delete user
-
 
 # Session 
 
@@ -33,4 +32,3 @@ work in progress ...
 
 
 `Get /api/:id/likes` fetch all the likes of a post/comment
-
