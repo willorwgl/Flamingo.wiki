@@ -1,5 +1,5 @@
 
-# User:
+# Users:
 | column_name     | data_type | details/validations       |
 |-----------------|-----------|---------------------------|
 | id              | integer   | not null, primary key     |
@@ -27,7 +27,7 @@
 | friend_id   | integer   | not null, indexed, foreign key |
 | id          | integer   | not null, primary key          |
 
-# Post
+# Posts
 
 | column_name | data_type | details/validations            |
 |-------------|-----------|--------------------------------|
@@ -35,11 +35,11 @@
 | body        | text      |                                |
 | body_image  | binary    |                                |
 | author_id   | integer   | not null, indexed, foreign key |
-| wall_id     | integer   | not null, indexed, foreign key | 
+| wall_id     | integer   | not null, indexed, foreign key | (user_id)
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 
-# Comment 
+# Comments 
 
 | column_name       | data_type | details/validations            |
 |-------------------|-----------|--------------------------------|
@@ -51,7 +51,7 @@
 | created_at        | datetime  | not null                       |
 | updated_at        | datetime  | not null                       |
 
-# post_like
+# Likes
 
 | column_name | data_type | details/validations            |
 |-------------|-----------|--------------------------------|
