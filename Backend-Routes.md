@@ -32,6 +32,5 @@ work in progress ...
 # Likes 
 
 
-
-
+`Get /api/:id/likes` fetch all the likes of a post/comment
 
