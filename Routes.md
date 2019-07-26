@@ -2,7 +2,7 @@
     * App
 
 
-/login 
+/login AuthRoute
 
     * LogInNav
         * Logo
@@ -21,7 +21,7 @@
     * Sidebar
     * NewsFeed
 
-/profile/:user_id
+/profile/:user_id 
 
     * Profile
         * ProfileNav
@@ -39,8 +39,11 @@
     * About
         * Overview
         * Workplace
+            * Workplace form 
         * Education
+            * Education form
         * Information
+            * Information form
     * MainFriends
     * Photos
 
