@@ -27,14 +27,14 @@ work in progress ...
 
 # Comments
 
-`Get /api/comments` fetch all comments
-`Get /api/:post_id/comments` fetch all the comments of a post
+* `Get /api/comments` fetch all comments
+* `Get /api/:post_id/comments` fetch all the comments of a post
 
 # Posts
-`Get /api/posts` fetch all posts
-`Get /api/:user_id/comments` fetch all the posts of a user
+* `Get /api/posts` fetch all posts
+* `Get /api/:user_id/comments` fetch all the posts of a user
 
 # Likes 
 
-`Get /api/posts` fetch all likes
-`Get /api/:id/likes` fetch all the likes of a post/comment
+* `Get /api/posts` fetch all likes
+* `Get /api/:id/likes` fetch all the likes of a post/comment
