@@ -10,15 +10,16 @@
 * Logged in users can create posts
 * Logged in users can comment on posts and comments
 * Users can delete and edit their own comments and posts
-### 5. Friending (0.5 day)
+### 5. News Feed
+### 6. Friending (0.5 day)
 * Users can add other users to their friends lists
-### 6. About me / Information (2 days) 
-* Users can share their information in their profiles/about me pages
-### 7. Likes (1 day) 
-* Users can like and unlike comments and posts
-### 8. README.md
+### 9. README.md
 Bonus: 
 ### News Feed ( 1 - 2 days ) 
 ### Searching ( 1 day )
 ### Messaging ( 3 days )
 ### Notification ( 2 days )
+### 7. About me / Information (2 days) 
+* Users can share their information in their profiles/about me pages
+### 8. Likes (1 day) 
+* Users can like and unlike comments and posts
